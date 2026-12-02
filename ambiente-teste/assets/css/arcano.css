@@ -1,0 +1,412 @@
+/* ==========================================================================
+   LANDING PAGE — ACONSELHAMENTO ARCANO (/arcano/arcano.css)
+   Identidade visual da marca com elementos simbólicos sofisticados do Tarô
+   ========================================================================== */
+
+.arcano-hero {
+  position: relative;
+  min-height: 88svh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 7.5rem 0 4.5rem;
+  background: linear-gradient(160deg, #071024 0%, var(--navy) 48%, #1a3060 100%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.arcano-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(245, 197, 24, 0.16), transparent 55%),
+    radial-gradient(circle at 80% 75%, rgba(37, 99, 176, 0.2), transparent 50%);
+  pointer-events: none;
+}
+
+/* Moldura simbólica de carta arcana sutil ao fundo */
+.arcano-frame-bg {
+  position: absolute;
+  width: 360px;
+  height: 540px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(245, 197, 24, 0.12);
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.arcano-frame-bg::before {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(245, 197, 24, 0.08);
+  border-radius: 12px;
+}
+
+.arcano-hero-content {
+  max-width: 820px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.arcano-sigil {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 197, 24, 0.45);
+  background: rgba(245, 197, 24, 0.08);
+  color: var(--yellow);
+  margin-bottom: 1.35rem;
+}
+
+.arcano-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5vw, 3.7rem);
+  line-height: 1.12;
+  color: var(--white);
+  margin-bottom: 0.85rem;
+}
+
+.arcano-hero h1 em {
+  font-style: normal;
+  color: var(--yellow);
+}
+
+.arcano-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 2.3vw, 1.48rem);
+  font-style: italic;
+  color: var(--yellow-light);
+  margin-bottom: 1.4rem;
+}
+
+.arcano-desc {
+  font-size: 1.04rem;
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 650px;
+  margin: 0 auto 2rem;
+  line-height: 1.82;
+}
+
+.arcano-meta-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2.2rem;
+}
+
+.arcano-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--white);
+}
+
+/* Conceito GPS Simbólico */
+.gps-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.gps-card {
+  background: var(--navy);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  padding: 2.3rem 2rem;
+  border: 1px solid rgba(245, 197, 24, 0.3);
+  position: relative;
+}
+
+.gps-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--yellow);
+  margin-bottom: 0.85rem;
+}
+
+.gps-card p {
+  font-size: 0.96rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.78;
+  margin-bottom: 1rem;
+}
+
+.gps-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.gps-points li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+  color: var(--white);
+}
+
+.gps-points li::before {
+  content: '✦';
+  color: var(--yellow);
+}
+
+/* Etapas SCANNER e SOLVER */
+.stages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.stage-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(245, 197, 24, 0.28);
+  border-radius: var(--radius-md);
+  padding: 2.4rem 2.1rem;
+  position: relative;
+}
+
+.stage-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to right, var(--yellow), var(--yellow-dark));
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.stage-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 0.75rem;
+}
+
+.stage-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--white);
+  margin-bottom: 0.85rem;
+}
+
+.stage-card p {
+  font-size: 0.98rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.stage-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.stage-list li {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.stage-list li::before {
+  content: '→';
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+/* Como Funciona & Formato */
+.format-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.format-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--yellow);
+  border-radius: var(--radius-md);
+  padding: 1.6rem 1.3rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.format-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 0.45rem;
+}
+
+.format-card span {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+/* Investimento e Processo de Agendamento */
+.booking-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 2.25rem;
+  align-items: stretch;
+}
+
+.arcano-price-card {
+  background: var(--yellow);
+  color: var(--navy);
+  border-radius: var(--radius-md);
+  padding: 2.5rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--shadow-md);
+}
+
+.arcano-price-val {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.arcano-pay-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 1.4rem 0 1.8rem;
+}
+
+.arcano-pay-list li {
+  font-size: 0.94rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.arcano-pay-list li::before {
+  content: '✓';
+  font-weight: 900;
+}
+
+.steps-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 2.4rem 2.2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.steps-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--navy);
+  margin-bottom: 1.5rem;
+}
+
+.booking-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.booking-steps li {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.step-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-steps strong {
+  display: block;
+  color: var(--navy);
+  font-size: 0.98rem;
+  margin-bottom: 0.2rem;
+}
+
+.booking-steps span {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.25fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.ethics-note {
+  margin-top: 2rem;
+  padding: 1.1rem 1.4rem;
+  border-radius: var(--radius-sm);
+  background: var(--sky);
+  border-left: 4px solid var(--blue);
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+  .gps-grid,
+  .stages-grid,
+  .booking-grid,
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+  .format-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .format-grid {
+    grid-template-columns: 1fr;
+  }
+  .arcano-hero {
+    padding: 6.2rem 0 3.5rem;
+  }
+}

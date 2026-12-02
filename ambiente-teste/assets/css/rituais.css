@@ -1,0 +1,474 @@
+/* ==========================================================================
+   LANDING PAGE — RITUAIS COLETIVOS (/rituais-coletivos/ | rituais.css)
+   Segue a identidade visual oficial (Navy, Azul Royal e Dourado Solar)
+   com diferenciação sutil para as 3 Chamas e selo beneficente.
+   ========================================================================== */
+
+/* Hero exclusivo dos Rituais Coletivos */
+.rituais-hero {
+  position: relative;
+  min-height: 86svh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 7.5rem 0 4.5rem;
+  background: linear-gradient(160deg, #071024 0%, var(--navy) 46%, #18366e 100%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.rituais-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 34%, rgba(245, 197, 24, 0.16), transparent 56%),
+    radial-gradient(circle at 20% 78%, rgba(37, 99, 176, 0.22), transparent 50%);
+  pointer-events: none;
+}
+
+/* Halo lunar geométrico sutil ao fundo */
+.rituais-lunar-ring {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(245, 197, 24, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.rituais-lunar-ring::before {
+  content: '';
+  position: absolute;
+  inset: 34px;
+  border: 1px dashed rgba(245, 197, 24, 0.1);
+  border-radius: 50%;
+}
+
+.rituais-hero-content {
+  max-width: 840px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.rituais-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5vw, 3.7rem);
+  line-height: 1.12;
+  color: var(--white);
+  margin-bottom: 0.9rem;
+}
+
+.rituais-hero h1 em {
+  font-style: normal;
+  color: var(--yellow);
+}
+
+.rituais-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 2.2vw, 1.44rem);
+  font-style: italic;
+  color: var(--yellow-light);
+  margin-bottom: 1.35rem;
+}
+
+.rituais-desc {
+  font-size: 1.04rem;
+  color: rgba(255, 255, 255, 0.84);
+  line-height: 1.82;
+  max-width: 670px;
+  margin: 0 auto 2rem;
+}
+
+.rituais-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2.2rem;
+}
+
+.rituais-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* ==========================================================================
+   ESTRUTURA COMUM DE TODOS OS RITUAIS (3 PASSOS)
+   ========================================================================== */
+.ritual-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.ritual-flow-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--yellow);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.65rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.ritual-flow-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.ritual-flow-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--navy);
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.ritual-flow-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  color: var(--navy);
+  margin-bottom: 0.65rem;
+}
+
+.ritual-flow-card p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.72;
+}
+
+/* ==========================================================================
+   CALENDÁRIO ANUAL — CARDS DOS RITUAIS
+   ========================================================================== */
+.ritual-feature-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(245, 197, 24, 0.32);
+  border-radius: var(--radius-md);
+  padding: 2.5rem 2.25rem;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 2.25rem;
+}
+
+.ritual-feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to right, var(--blue-light), var(--yellow), #E07A9F);
+}
+
+.ritual-period-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--navy);
+  background: var(--yellow);
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.1rem;
+}
+
+.ritual-period-pill--charity {
+  background: #E8F0FB;
+  color: var(--navy);
+  border: 1px solid rgba(59, 130, 212, 0.45);
+}
+
+.ritual-feature-header {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.ritual-feature-card h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  color: var(--white);
+  line-height: 1.24;
+  margin-bottom: 0.9rem;
+}
+
+.ritual-feature-desc {
+  font-size: 1rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* Grid das 3 Luas e 3 Chamas (Áries, Touro, Gêmeos) */
+.moons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+  margin: 1.75rem 0;
+}
+
+.moon-card {
+  background: rgba(8, 18, 41, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.25rem;
+  border-top: 3px solid var(--yellow);
+}
+
+.moon-card--azul {
+  border-top-color: #3B82D4;
+}
+
+.moon-card--dourada {
+  border-top-color: #F5C518;
+}
+
+.moon-card--rosa {
+  border-top-color: #E07A9F;
+}
+
+.moon-flame-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.7rem;
+}
+
+.moon-card--azul .moon-flame-tag {
+  background: rgba(59, 130, 212, 0.2);
+  color: #93C5FD;
+}
+
+.moon-card--dourada .moon-flame-tag {
+  background: rgba(245, 197, 24, 0.18);
+  color: var(--yellow-light);
+}
+
+.moon-card--rosa .moon-flame-tag {
+  background: rgba(224, 122, 159, 0.2);
+  color: #F9A8D4;
+}
+
+.moon-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  color: var(--white);
+  margin-bottom: 0.35rem;
+}
+
+.moon-card p {
+  font-size: 0.88rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.6;
+}
+
+/* Caixa de preço e bônus dentro do card de ritual */
+.ritual-offer-box {
+  background: var(--yellow);
+  color: var(--navy);
+  border-radius: var(--radius-md);
+  padding: 1.85rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+}
+
+.ritual-offer-box--charity {
+  background: var(--white);
+  color: var(--navy);
+  border-top: 4px solid var(--blue);
+}
+
+.ritual-price-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.82;
+}
+
+.ritual-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ritual-price-old {
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.ritual-price-current {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.ritual-bonus-pill {
+  background: rgba(13, 27, 62, 0.1);
+  border-left: 3px solid var(--navy);
+  padding: 0.75rem 0.9rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.ritual-offer-box--charity .ritual-bonus-pill {
+  background: var(--sky);
+  border-left-color: var(--blue);
+}
+
+.ritual-combo-alert {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--navy);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  line-height: 1.5;
+}
+
+/* Grid de 2 colunas para Julho (7 Deuses da Sorte) e Dezembro (Próximo Ano) */
+.rituals-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.ritual-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(245, 197, 24, 0.28);
+  border-radius: var(--radius-md);
+  padding: 2.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.65rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.ritual-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to right, var(--yellow), var(--yellow-dark));
+}
+
+.ritual-card--charity::before {
+  background: linear-gradient(to right, var(--blue-light), var(--yellow));
+}
+
+.ritual-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--white);
+  line-height: 1.28;
+  margin-bottom: 0.85rem;
+}
+
+.ritual-card p {
+  font-size: 0.96rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.78;
+}
+
+.ritual-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 1.25rem;
+}
+
+.ritual-points li {
+  font-size: 0.91rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.ritual-points li::before {
+  content: '✦';
+  color: var(--yellow);
+  font-size: 0.8rem;
+  margin-top: 0.1rem;
+}
+
+/* Nota de responsabilidade e seção sobre */
+.ethics-note {
+  margin-top: 2.2rem;
+  padding: 1.15rem 1.45rem;
+  border-radius: var(--radius-sm);
+  background: var(--sky);
+  border-left: 4px solid var(--blue);
+  font-size: 0.89rem;
+  color: var(--text-mid);
+  line-height: 1.65;
+}
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.25fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .ritual-feature-header,
+  .rituals-secondary-grid,
+  .ritual-flow-grid,
+  .moons-grid,
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .rituais-hero {
+    padding: 6.2rem 0 3.5rem;
+  }
+  .ritual-feature-card,
+  .ritual-card {
+    padding: 1.75rem 1.35rem;
+  }
+}

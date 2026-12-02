@@ -1,0 +1,335 @@
+/* ==========================================================================
+   LANDING PAGE — TRATAMENTO HARMONY (/harmony/harmony.css)
+   ========================================================================== */
+
+.lp-hero {
+  position: relative;
+  min-height: 86svh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 7.5rem 0 4.5rem;
+  background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 46%, #183a76 100%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.lp-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 62% 62% at 50% 42%, rgba(245, 197, 24, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+.lp-hero-content {
+  max-width: 840px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.lp-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.8vw, 3.6rem);
+  line-height: 1.14;
+  margin-bottom: 0.9rem;
+  color: var(--white);
+}
+
+.lp-hero h1 em {
+  font-style: normal;
+  color: var(--yellow);
+}
+
+.lp-hero-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 2.2vw, 1.42rem);
+  font-style: italic;
+  color: var(--yellow-light);
+  margin-bottom: 1.4rem;
+}
+
+.lp-hero-desc {
+  font-size: 1.04rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.82;
+  max-width: 660px;
+  margin: 0 auto 2rem;
+}
+
+.lp-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2.2rem;
+}
+
+.lp-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Sinais / Identificação */
+.pain-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 2.2rem auto 0;
+  max-width: 780px;
+}
+
+.pain-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--yellow);
+  border-radius: var(--radius-sm);
+  padding: 1.1rem 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Metáfora da Árvore */
+.tree-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 3.5rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.tree-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+  position: relative;
+}
+
+.tree-diagram::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(to bottom, rgba(245, 197, 24, 0.55), rgba(245, 197, 24, 0.12));
+  z-index: 0;
+}
+
+.tree-node {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 290px;
+  background: rgba(13, 27, 62, 0.9);
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.35rem;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+}
+
+.tree-node strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--yellow);
+  letter-spacing: 0.08em;
+}
+
+.tree-node span {
+  display: block;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: 0.2rem;
+}
+
+/* Etapas / 4 Frentes ao longo de 5 sessões */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+}
+
+.pillar-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(245, 197, 24, 0.22);
+  border-radius: var(--radius-md);
+  padding: 1.85rem;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.pillar-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--yellow);
+}
+
+.pillar-num {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: var(--yellow);
+  margin-bottom: 0.5rem;
+}
+
+.pillar-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 0.55rem;
+}
+
+.pillar-desc {
+  font-size: 0.94rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.72;
+}
+
+/* Card de Investimento */
+.investment-box {
+  margin-top: 3rem;
+  background: var(--yellow);
+  color: var(--navy);
+  border-radius: var(--radius-md);
+  padding: 2.3rem 2.2rem;
+  display: grid;
+  grid-template-columns: 1.1fr 1.2fr auto;
+  gap: 1.75rem;
+  align-items: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.25);
+}
+
+.investment-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  opacity: 0.82;
+  margin-bottom: 0.35rem;
+}
+
+.investment-price {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.investment-detail {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 0.35rem;
+  opacity: 0.88;
+}
+
+.investment-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem 1rem;
+}
+
+.investment-list li {
+  font-size: 0.86rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.investment-list li::before {
+  content: '✓';
+  font-weight: 900;
+}
+
+/* Benefícios e Objetivos */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.benefit-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--yellow);
+  border-radius: var(--radius-md);
+  padding: 1.85rem 1.55rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.benefit-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  color: var(--navy);
+  margin-bottom: 0.65rem;
+}
+
+.benefit-card p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  line-height: 1.72;
+}
+
+/* Disclaimer ético */
+.ethics-note {
+  margin-top: 2.2rem;
+  padding: 1.1rem 1.4rem;
+  border-radius: var(--radius-sm);
+  background: var(--sky);
+  border-left: 4px solid var(--blue);
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  line-height: 1.65;
+}
+
+/* Sobre compacto nas LPs */
+.bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.25fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .tree-grid,
+  .bio-grid,
+  .investment-box {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .investment-list {
+    justify-items: center;
+  }
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .pain-grid,
+  .pillars-grid,
+  .benefits-grid,
+  .investment-list {
+    grid-template-columns: 1fr;
+  }
+  .lp-hero {
+    padding: 6.2rem 0 3.5rem;
+  }
+}

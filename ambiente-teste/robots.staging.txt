@@ -1,0 +1,6 @@
+# Configuração exclusiva para AMBIENTE DE TESTES / STAGING
+# NÃO publicar este arquivo como robots.txt no domínio de produção (jpmagoterapeuta.com.br).
+# Recomendação complementar: aplicar cabeçalho HTTP "X-Robots-Tag: noindex, nofollow" ou autenticação no staging.
+
+User-agent: *
+Disallow: /
