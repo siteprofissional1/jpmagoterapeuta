@@ -14,13 +14,36 @@
 
   /**
    * Configuração oficial centralizada do site.
-   * ATENÇÃO: A mensagem do WhatsApp deve permanecer exatamente "Oi, vim pelo site".
+   * As mensagens do WhatsApp são personalizadas por página (e por card específico
+   * quando houver data-wa-message) para identificar a origem do contato.
    */
+  var PAGE_LABELS = Object.freeze({
+    institucional: 'Inicial',
+    bio: 'Links (Bio)',
+    harmony: 'Tratamento Harmony',
+    fortune: 'Tratamento Fortune',
+    arcano: 'Aconselhamento Arcano',
+    rituais: 'Rituais Coletivos',
+    podcasts: 'Podcasts e Entrevistas',
+    'apometria-em-ourinhos': 'Apometria em Ourinhos',
+    'constelacao-familiar-em-ourinhos': 'Constelação Familiar em Ourinhos',
+    'eft-em-ourinhos-emotional-freedom-techniques': 'EFT em Ourinhos',
+    'mesa-radionica-em-ourinhos': 'Mesa Radiônica em Ourinhos',
+    'reiki-em-ourinhos': 'Reiki em Ourinhos',
+    'terapia-holistica-em-ourinhos': 'Terapia Holística em Ourinhos'
+  });
+
+  function buildWhatsAppUrl(message) {
+    return 'https://wa.me/5514997908367?text=' + encodeURIComponent(message);
+  }
+
   window.JP_SITE_CONFIG = Object.freeze({
     brandName: 'João Palma — JP Mago & Terapeuta',
     whatsappDisplay: '(14) 99790-8367',
     whatsappNumber: '5514997908367',
-    whatsappUrl: 'https://wa.me/5514997908367?text=Oi%2C%20vim%20pelo%20site',
+    whatsappUrl: buildWhatsAppUrl('Oi, vim pelo site e gostaria de mais informações.'),
+    pageLabels: PAGE_LABELS,
+    buildWhatsAppUrl: buildWhatsAppUrl,
     email: 'joaopalmamagoterapeuta@gmail.com',
     address: 'R. Nove de Julho, 582 — 9º andar, Sala 92 — Centro, Ourinhos - SP, 19900-071',
     mapsUrl: 'https://maps.app.goo.gl/bk4J22eMi56esuYB7',
@@ -330,11 +353,20 @@
   }
 
   /**
-   * Garante integridade global de todos os links de WhatsApp (failsafe).
+   * Garante integridade global dos links de WhatsApp preservando a mensagem
+   * personalizada de cada página (ou do atributo data-wa-message do botão).
    */
   function enforceStandardWhatsAppLinks() {
+    var bodyService = document.body.getAttribute('data-service') || '';
+    var pageLabel = PAGE_LABELS[bodyService];
+    var defaultMessage = pageLabel
+      ? 'Oi, vim pelo site na página ' + pageLabel + ' e gostaria de mais informações.'
+      : 'Oi, vim pelo site e gostaria de mais informações.';
+
     document.querySelectorAll('a[href*="wa.me/"]').forEach(function (link) {
-      link.setAttribute('href', window.JP_SITE_CONFIG.whatsappUrl);
+      var customMessage = link.getAttribute('data-wa-message');
+      var message = customMessage || defaultMessage;
+      link.setAttribute('href', buildWhatsAppUrl(message));
     });
   }
 
