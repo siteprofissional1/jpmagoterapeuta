@@ -6,7 +6,8 @@
 User-agent: *
 Allow: /
 
-# Evita rastreamento de arquivos de documentação interna e backups legados caso ainda estejam no diretório
+# Evita rastreamento de arquivos de documentação interna, staging e backups legados caso ainda estejam no diretório
+Disallow: /ambiente-teste/
 Disallow: /documentation/
 Disallow: /RELATORIO-IMPLEMENTACAO.md
 Disallow: /README.md

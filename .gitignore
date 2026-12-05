@@ -2,8 +2,9 @@
 # GITIGNORE - JP MAGO TERAPEUTA (jpmagoterapeuta.com.br)
 # ==============================================================================
 
-# Pastas de ambiente de teste local (ambiente-teste/ liberado para validação no GitHub Pages)
+# Pastas de ambiente de teste local (homologacao antes de subir na main)
 *-ambiente-teste/
+ambiente-teste/
 
 # Diretorios internos de agentes, backups e documentacao local
 .agents/
