@@ -1,24 +1,38 @@
 # Configuração de produção — https://jpmagoterapeuta.com.br/
-# Recursos estáticos (CSS, JS, imagens) permanecem liberados para renderização completa pelos buscadores.
-# ATENÇÃO: Caso publique uma cópia em ambiente de homologação/testes, use robots.staging.txt
-# em conjunto com proteção de acesso (HTTP Basic Auth ou cabeçalho X-Robots-Tag: noindex).
+# Recursos estáticos (CSS, JS, imagens) e páginas públicas liberados para buscadores e IAs.
 
 User-agent: *
 Allow: /
-
-# Evita rastreamento de arquivos de documentação interna, staging e backups legados caso ainda estejam no diretório
 Disallow: /ambiente-teste/
 Disallow: /documentation/
-Disallow: /RELATORIO-IMPLEMENTACAO.md
 Disallow: /README.md
-Disallow: /index-old.html
-Disallow: /index%20old.html
-Disallow: /index%20(2).html
-Disallow: /index%202%202.html
-Disallow: /constelacao-familiar-em-ourinhos/gemini-constelacao.html
-Disallow: /constelacao-familiar-em-ourinhos/index-old-change15-05-2026.html
-Disallow: /mesa-radionica-em-ourinhos/gemini2.html
-Disallow: /reiki-em-ourinhos/index-old-15-05-2026.html
-Disallow: /reiki-em-ourinhos/reiki-gemini.html
 
+# Liberação explícita para crawlers de busca e treinamento de IAs (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Mapa canônico XML e resumo estruturado para LLMs
 Sitemap: https://jpmagoterapeuta.com.br/sitemap.xml
+# LLMs: https://jpmagoterapeuta.com.br/llms.txt
+# LLMs Full: https://jpmagoterapeuta.com.br/llms-full.txt

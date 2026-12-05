@@ -1,0 +1,36 @@
+# João Palma — Mago & Terapeuta (JP Mago & Terapeuta)
+
+> Site oficial de João Palma (JP Mago & Terapeuta), mago e terapeuta energético com atendimento presencial em Ourinhos/SP e atendimento online para todo o Brasil e exterior. Criador do Tratamento Harmony (saúde emocional), Tratamento Fortune (saúde financeira e prosperidade), Aconselhamento Arcano (Tarô magístico — Scanner & Solver) e condutor de Rituais Coletivos ao vivo.
+
+- **Domínio oficial:** https://jpmagoterapeuta.com.br/
+- **Profissional:** João Palma (Mago & Terapeuta / JP Mago & Terapeuta)
+- **Atendimento:** Online (Brasil e exterior) e Presencial em Ourinhos/SP
+- **Endereço presencial:** R. Nove de Julho, 582 — 9º andar, Sala 92 — Centro, Ourinhos - SP, CEP 19900-071 (Google Maps: https://maps.app.goo.gl/bk4J22eMi56esuYB7)
+- **WhatsApp oficial:** +55 (14) 99790-8367
+- **E-mail:** joaopalmamagoterapeuta@gmail.com
+- **Redes oficiais:** Instagram (@jpmagoterapeuta), YouTube (@JoãoPalmaMagoTerapeuta), TikTok (@jpmagoterapeuta6), Facebook Profissional
+- **Atualizado em:** 2026-12-04
+
+## Páginas Principais
+
+- [Página Inicial Institucional](https://jpmagoterapeuta.com.br/): Apresentação oficial de João Palma, trajetória, visão geral dos atendimentos, modalidades online e presencial em Ourinhos/SP e canais oficiais.
+- [Tratamento Harmony](https://jpmagoterapeuta.com.br/harmony/): Terapia energética profunda voltada à saúde emocional. 5 atendimentos de até 2 horas cada (5x de R$ 224 / total R$ 1.120,00), trabalhando Eu Atual, Ancestralidade, Vidas Passadas e Harmonia do Lar.
+- [Tratamento Fortune](https://jpmagoterapeuta.com.br/fortune/): Terapia energética para saúde financeira, harmonização com a força da prosperidade e alinhamento com fluxos financeiros. 5 etapas estruturadas com sessões de até 2 horas cada e reframe energético (6x de R$ 242 / total R$ 1.452,00).
+- [Aconselhamento Arcano](https://jpmagoterapeuta.com.br/arcano/): Consulta de Tarô magístico como GPS simbólico para clareza, estratégia e tomada de decisão. 1 tema por consulta, até 1 hora, em duas etapas práticas (Scanner e Solver). Investimento: R$ 152,00 via Pix ou cartão.
+- [Rituais Coletivos](https://jpmagoterapeuta.com.br/rituais-coletivos/): Calendário anual de rituais ao vivo (preparação 7 dias antes, preparo especial no dia e ritual ao vivo): 3 Luas no início do ano (Áries/Chama Azul, Touro/Chama Dourada, Gêmeos/Chama Rosa + bônus curso Os Segredos Espirituais do Coração — de R$ 240 por R$ 197, combo indivisível), Ritual da Bênção com os 7 Deuses da Sorte em 29 de julho (R$ 153, valor revertido em doação beneficente) e Ritual de Harmonização de Dezembro (de R$ 125 por R$ 89 + bônus Mapa Tarológico Pessoal).
+- [Podcasts e Entrevistas](https://jpmagoterapeuta.com.br/podcasts/): Acervo cronológico com 28 participações oficiais de João Palma em podcasts sobre espiritualidade, terapia energética, magia prática e defesa energética.
+- [Links Oficiais (Bio)](https://jpmagoterapeuta.com.br/bio/): Central de links rápidos — "Transforme sua energia, redefina sua saúde".
+
+## Páginas de SEO Local (Ourinhos/SP)
+
+- [Apometria em Ourinhos/SP](https://jpmagoterapeuta.com.br/apometria-em-ourinhos/): Relação entre limpeza espiritual pontual e reestruturação energética profunda em Ourinhos/SP.
+- [Constelação Familiar em Ourinhos/SP](https://jpmagoterapeuta.com.br/constelacao-familiar-em-ourinhos/): Consciência sistêmica integrada à harmonização do eu atual, raízes familiares e lar.
+- [EFT em Ourinhos/SP](https://jpmagoterapeuta.com.br/eft-em-ourinhos-emotional-freedom-techniques/): Emotional Freedom Techniques e reorganização energética de padrões emocionais.
+- [Mesa Radiônica em Ourinhos/SP](https://jpmagoterapeuta.com.br/mesa-radionica-em-ourinhos/): Harmonização vibracional integrada à autonomia energética.
+- [Reiki em Ourinhos/SP](https://jpmagoterapeuta.com.br/reiki-em-ourinhos/): Limpeza, reorganização e energização emocional presencial em Ourinhos/SP e online.
+- [Terapia Holística em Ourinhos/SP](https://jpmagoterapeuta.com.br/terapia-holistica-em-ourinhos/): Abordagem integrativa de corpo, mente e energia em Ourinhos/SP e online.
+
+## Documentação Completa para IAs
+
+- [Versão detalhada (llms-full.txt)](https://jpmagoterapeuta.com.br/llms-full.txt): Tabela comparativa completa de serviços, valores, etapas, FAQs oficiais e nota de responsabilidade ética.
+- [Sitemap XML](https://jpmagoterapeuta.com.br/sitemap.xml): Lista canônica das 12 páginas indexáveis.
