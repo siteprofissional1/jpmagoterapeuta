@@ -1,0 +1,350 @@
+/* ==========================================================================
+   LANDING PAGE — TRATAMENTO FORTUNE (/fortune/ | fortune.css)
+   Saúde financeira, prosperidade e alinhamento com fluxos financeiros
+   dentro do design system oficial (Navy, Azul Royal e Dourado Solar).
+   ========================================================================== */
+
+/* Hero exclusivo do Tratamento Fortune */
+.fortune-hero {
+  position: relative;
+  min-height: 86svh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 7.5rem 0 4.5rem;
+  background: linear-gradient(158deg, #061024 0%, var(--navy) 46%, #18366b 100%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.fortune-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 64% 58% at 50% 40%, rgba(245, 197, 24, 0.18), transparent 66%),
+    radial-gradient(circle at 82% 76%, rgba(37, 99, 176, 0.22), transparent 48%);
+  pointer-events: none;
+}
+
+/* Moldura geométrica sutil remetendo a estrutura e prosperidade */
+.fortune-geometry {
+  position: absolute;
+  width: 460px;
+  height: 460px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  border: 1px solid rgba(245, 197, 24, 0.11);
+  pointer-events: none;
+}
+
+.fortune-geometry::before {
+  content: '';
+  position: absolute;
+  inset: 28px;
+  border: 1px solid rgba(245, 197, 24, 0.08);
+}
+
+.fortune-hero-content {
+  max-width: 840px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.fortune-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5vw, 3.7rem);
+  line-height: 1.12;
+  color: var(--white);
+  margin-bottom: 0.9rem;
+}
+
+.fortune-hero h1 em {
+  font-style: normal;
+  color: var(--yellow);
+}
+
+.fortune-sub {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 2.2vw, 1.44rem);
+  font-style: italic;
+  color: var(--yellow-light);
+  margin-bottom: 1.35rem;
+}
+
+.fortune-desc {
+  font-size: 1.04rem;
+  color: rgba(255, 255, 255, 0.84);
+  line-height: 1.82;
+  max-width: 670px;
+  margin: 0 auto 2rem;
+}
+
+.fortune-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2.2rem;
+}
+
+.fortune-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(245, 197, 24, 0.35);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* ==========================================================================
+   SINAIS DE DESALINHAMENTO FINANCEIRO (QUANDO BUSCAR)
+   ========================================================================== */
+.fortune-signs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 2.2rem auto 0;
+  max-width: 820px;
+}
+
+.fortune-sign {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--yellow);
+  border-radius: var(--radius-sm);
+  padding: 1.15rem 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+}
+
+.fortune-sign-mark {
+  color: var(--yellow-dark);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   AS 5 ETAPAS ESTRUTURADAS DO TRATAMENTO FORTUNE
+   ========================================================================== */
+.fortune-stages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.fortune-stage-card {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(245, 197, 24, 0.24);
+  border-radius: var(--radius-md);
+  padding: 1.85rem 2rem;
+  transition: transform var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.fortune-stage-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--yellow);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.fortune-stage-num {
+  width: 62px;
+  height: 62px;
+  border-radius: var(--radius-md);
+  background: rgba(245, 197, 24, 0.14);
+  border: 1px solid rgba(245, 197, 24, 0.48);
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fortune-stage-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  color: var(--white);
+  margin-bottom: 0.45rem;
+  line-height: 1.35;
+}
+
+.fortune-stage-body p {
+  font-size: 0.95rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.75;
+}
+
+.fortune-stage-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+.fortune-stage-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--yellow-light);
+  background: rgba(245, 197, 24, 0.1);
+  border: 1px solid rgba(245, 197, 24, 0.28);
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-sm);
+}
+
+/* ==========================================================================
+   CAIXA DE INVESTIMENTO (6x de R$ 242 — R$ 1.452,00)
+   ========================================================================== */
+.investment-box {
+  margin-top: 3rem;
+  background: var(--yellow);
+  color: var(--navy);
+  border-radius: var(--radius-md);
+  padding: 2.35rem 2.2rem;
+  display: grid;
+  grid-template-columns: 1.1fr 1.2fr auto;
+  gap: 1.75rem;
+  align-items: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.26);
+}
+
+.investment-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  opacity: 0.82;
+  margin-bottom: 0.35rem;
+}
+
+.investment-price {
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 3.6vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.investment-detail {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 0.35rem;
+  opacity: 0.88;
+}
+
+.investment-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem 1rem;
+}
+
+.investment-list li {
+  font-size: 0.86rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.investment-list li::before {
+  content: '✓';
+  font-weight: 900;
+}
+
+/* ==========================================================================
+   OBJETIVOS, NOTA DE RESPONSABILIDADE E BIO
+   ========================================================================== */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.benefit-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--yellow);
+  border-radius: var(--radius-md);
+  padding: 1.85rem 1.55rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.benefit-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  color: var(--navy);
+  margin-bottom: 0.65rem;
+}
+
+.benefit-card p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  line-height: 1.72;
+}
+
+.ethics-note {
+  margin-top: 2.2rem;
+  padding: 1.15rem 1.45rem;
+  border-radius: var(--radius-sm);
+  background: var(--sky);
+  border-left: 4px solid var(--blue);
+  font-size: 0.89rem;
+  color: var(--text-mid);
+  line-height: 1.65;
+}
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.25fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+@media (max-width: 960px) {
+  .bio-grid,
+  .investment-box {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .investment-list {
+    justify-items: center;
+  }
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .fortune-signs-grid,
+  .benefits-grid,
+  .investment-list {
+    grid-template-columns: 1fr;
+  }
+  .fortune-stage-card {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem 1.35rem;
+  }
+  .fortune-hero {
+    padding: 6.2rem 0 3.5rem;
+  }
+}

@@ -1,0 +1,198 @@
+/* ==========================================================================
+   PÁGINA DE BIO (LINKTREE PRÓPRIO) — /bio/ (bio.css)
+   Mobile-first, ultraleve, foco máximo em conversão pelo WhatsApp
+   ========================================================================== */
+
+body.bio-page {
+  min-height: 100svh;
+  background: linear-gradient(165deg, var(--navy-deep) 0%, var(--navy) 52%, #18366b 100%);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bio-shell {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 2rem;
+  text-align: center;
+}
+
+.bio-avatar {
+  width: 118px;
+  height: 118px;
+  margin: 0 auto 1.15rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid var(--yellow);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  background: var(--navy-mid);
+}
+
+.bio-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.bio-name {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.2rem;
+}
+
+.bio-role {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 0.85rem;
+}
+
+.bio-tagline {
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.6;
+  max-width: 370px;
+  margin: 0 auto 1.75rem;
+}
+
+.bio-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.9rem;
+}
+
+.bio-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  width: 100%;
+  min-height: 58px;
+  padding: 0.9rem 1.2rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(245, 197, 24, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  text-decoration: none;
+  text-align: left;
+  transition: transform var(--transition), background var(--transition), border-color var(--transition);
+}
+
+.bio-link:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--yellow);
+}
+
+.bio-link--primary {
+  background: var(--yellow);
+  color: var(--navy);
+  border-color: var(--yellow);
+  box-shadow: var(--shadow-gold);
+}
+
+.bio-link--primary:hover {
+  background: var(--yellow-light);
+  border-color: var(--yellow-light);
+}
+
+.bio-link-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.bio-link-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bio-link-text strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.bio-link-text span {
+  display: block;
+  font-size: 0.78rem;
+  opacity: 0.82;
+  margin-top: 0.1rem;
+}
+
+.bio-link-arrow {
+  font-size: 1rem;
+  opacity: 0.75;
+  flex-shrink: 0;
+}
+
+.bio-socials-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 0.9rem;
+}
+
+.bio-socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.bio-social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 42px;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all var(--transition);
+}
+
+.bio-social-btn:hover {
+  background: var(--yellow);
+  color: var(--navy);
+  border-color: var(--yellow);
+}
+
+.bio-footer {
+  width: 100%;
+  padding: 1.25rem 1.25rem 1.75rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(8, 18, 41, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.bio-footer-address {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.68);
+}
