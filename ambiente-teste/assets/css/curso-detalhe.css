@@ -4,6 +4,91 @@
    com estrutura de conversão no padrão das páginas Harmony, Fortune e Arcano.
    ========================================================================== */
 
+/* ==========================================================================
+   MODO DATAS PORTAIS (1/1 até 12/12 — Fuso de Brasília)
+   Nos dias normais, elementos .portal-only ficam ocultos (zero menção a promo).
+   Nas Datas Portais (ou ?portal=1), body.portal-active revela automaticamente.
+   ========================================================================== */
+.portal-only {
+  display: none !important;
+}
+
+body.portal-active .portal-only {
+  display: revert !important;
+}
+
+body.portal-active .normal-only {
+  display: none !important;
+}
+
+/* Faixa dourada de Portal Ativo exibida automaticamente nos dias 1/1..12/12 */
+.portal-promo-band {
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 1.15rem 0;
+  border-bottom: 3px solid var(--yellow-dark);
+}
+
+.portal-promo-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+
+.portal-promo-title {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.portal-preview-pill {
+  font-family: var(--font-sans);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background: rgba(13, 27, 62, 0.14);
+  color: var(--navy);
+  border: 1px solid rgba(13, 27, 62, 0.28);
+}
+
+.portal-promo-text {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--navy);
+  opacity: 0.92;
+}
+
+.portal-countdown-chip {
+  background: var(--navy);
+  color: var(--white);
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.74rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.portal-countdown-chip strong {
+  display: block;
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  letter-spacing: 0.08em;
+}
+
 /* Hero exclusivo de Curso / Aulona */
 .detail-hero {
   position: relative;
@@ -194,8 +279,19 @@
   flex-wrap: wrap;
 }
 
-.investment-price-old {
-  font-size: 1.05rem;
+/* Preço regular em destaque nos dias comuns; riscado somente em body.portal-active */
+.investment-price-regular {
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 3.6vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.08;
+  text-decoration: none;
+  opacity: 1;
+}
+
+body.portal-active .investment-price-regular {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
   font-weight: 700;
   text-decoration: line-through;
   opacity: 0.68;
@@ -206,6 +302,19 @@
   font-size: clamp(1.95rem, 3.6vw, 2.55rem);
   font-weight: 700;
   line-height: 1.08;
+}
+
+.portal-savings-pill {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--navy);
+  color: var(--yellow);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 .investment-detail {

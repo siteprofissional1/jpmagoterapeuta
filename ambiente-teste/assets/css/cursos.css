@@ -97,12 +97,29 @@
 }
 
 /* ==========================================================================
+   MODO DATAS PORTAIS (1/1 até 12/12 — Fuso de Brasília)
+   Nos dias normais, elementos .portal-only ficam ocultos (zero menção a promo).
+   Nas Datas Portais (ou ?portal=1), body.portal-active revela automaticamente.
+   ========================================================================== */
+.portal-only {
+  display: none !important;
+}
+
+body.portal-active .portal-only {
+  display: revert !important;
+}
+
+body.portal-active .normal-only {
+  display: none !important;
+}
+
+/* ==========================================================================
    FAIXA DE PREÇO ESPECIAL EM DATAS PORTAIS (1/1, 2/2 ... 12/12)
    ========================================================================== */
 .portal-promo-band {
   background: var(--yellow);
   color: var(--navy);
-  padding: 1.6rem 0;
+  padding: 1.45rem 0;
   border-bottom: 3px solid var(--yellow-dark);
 }
 
@@ -121,6 +138,23 @@
   font-size: 1.12rem;
   font-weight: 700;
   margin-bottom: 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.portal-preview-pill {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-sm);
+  background: rgba(13, 27, 62, 0.14);
+  color: var(--navy);
+  border: 1px solid rgba(13, 27, 62, 0.28);
 }
 
 .portal-promo-text {
@@ -134,6 +168,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
+  align-items: center;
 }
 
 .portal-price-chip {
@@ -149,6 +184,25 @@
   color: var(--yellow);
   font-family: var(--font-display);
   font-size: 0.96rem;
+}
+
+.portal-countdown-chip {
+  background: rgba(13, 27, 62, 0.92);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.65rem 1.05rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.portal-countdown-chip strong {
+  display: block;
+  color: var(--yellow);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
 }
 
 /* ==========================================================================
@@ -472,8 +526,20 @@ a.trail-item-name:hover {
   flex-wrap: wrap;
 }
 
+/* Preço normal em destaque nos dias comuns; riscado apenas em body.portal-active */
 .price-regular {
-  font-size: 0.88rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--yellow);
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+body.portal-active .price-regular {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 400;
   color: rgba(255, 255, 255, 0.65);
   text-decoration: line-through;
 }
@@ -488,7 +554,7 @@ a.trail-item-name:hover {
 
 .price-caption {
   font-size: 0.76rem;
-  color: rgba(255, 255, 255, 0.74);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 /* Card de Aulona em fundo claro */
@@ -547,8 +613,20 @@ a.trail-item-name:hover {
   gap: 0.85rem;
 }
 
+/* Preço normal em destaque nos dias comuns; riscado apenas em body.portal-active */
 .aulona-price-regular {
-  font-size: 0.86rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+body.portal-active .aulona-price-regular {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 400;
   color: var(--text-muted);
   text-decoration: line-through;
 }
