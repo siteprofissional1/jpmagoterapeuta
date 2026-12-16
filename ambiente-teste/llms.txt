@@ -22,6 +22,23 @@
 - [Podcasts e Entrevistas](https://jpmagoterapeuta.com.br/podcasts/): Acervo cronológico com 32 participações oficiais de João Palma em podcasts sobre espiritualidade, terapia energética, magia prática e defesa energética.
 - [Links Oficiais (Bio)](https://jpmagoterapeuta.com.br/bio/): Central de links rápidos — "Transforme sua energia, redefina sua saúde".
 
+
+## Páginas Individuais de Cursos e Aulonas
+
+- [Curso Sensibilidade Energética (Presencial)](https://jpmagoterapeuta.com.br/cursos/sensibilidade-energetica/): Passo 1 da Trilha dos Cursos — formato presencial (R$ 530 / R$ 440 em datas portais).
+- [Curso Proteção Energética](https://jpmagoterapeuta.com.br/cursos/protecao-energetica/): Defesa além de levantar escudos contra inveja, olho gordo e ataques — gravação + aula de tira-dúvidas (R$ 530 / R$ 440).
+- [Curso Tarot — Oráculo e Magia](https://jpmagoterapeuta.com.br/cursos/tarot-oraculo-e-magia/): Arcanos Maiores e Menores, estrutura de atendimento e magia com Tarot (R$ 530 / R$ 440).
+- [Curso Gestão Interior](https://jpmagoterapeuta.com.br/cursos/gestao-interior/): Ferramentas práticas para usar o psiquismo a seu favor (R$ 530 / R$ 440).
+- [Curso Devas (Presencial)](https://jpmagoterapeuta.com.br/cursos/devas/): Contato com a força dos devas e potencial dos reinos vegetal e mineral — presencial (R$ 530 / R$ 440).
+- [Curso Poder do 7 (Setenário)](https://jpmagoterapeuta.com.br/cursos/poder-do-7/): Usando a força do Setenário na vida prática (R$ 530 / R$ 440).
+- [Aulona Alquimia Psíquica](https://jpmagoterapeuta.com.br/cursos/alquimia-psiquica/): Lições desta encarnação através dos planetas (R$ 89 / R$ 71).
+- [Aulona Cuidando da Ancestralidade](https://jpmagoterapeuta.com.br/cursos/cuidando-da-ancestralidade/): Raízes familiares, cordões de ligação e antepassados (R$ 89 / R$ 71).
+- [Aulona Casa Mágica](https://jpmagoterapeuta.com.br/cursos/casa-magica/): Limpeza, energização e harmonização de cada cômodo da casa (R$ 89 / R$ 71).
+- [Aulona 4 Elementos](https://jpmagoterapeuta.com.br/cursos/4-elementos/): Autorregulação energética pessoal e da casa (R$ 89 / R$ 71).
+- [Aulona Prática Energética Cotidiana](https://jpmagoterapeuta.com.br/cursos/pratica-energetica-cotidiana/): Do acordar ao dormir — proteção de vampiros energéticos e encaminhamento (R$ 89 / R$ 71).
+- [Aulona 7 Linhas de Umbanda](https://jpmagoterapeuta.com.br/cursos/7-linhas-de-umbanda/): Usos práticos da força das 7 linhas (R$ 89 / R$ 71).
+- [Aulona Lidando com o Caos](https://jpmagoterapeuta.com.br/cursos/lidando-com-o-caos/): Equilíbrio e centramento energético em fases turbulentas (R$ 89 / R$ 71).
+
 ## Páginas de SEO Local (Ourinhos/SP)
 
 - [Apometria em Ourinhos/SP](https://jpmagoterapeuta.com.br/apometria-em-ourinhos/): Relação entre limpeza espiritual pontual e reestruturação energética profunda em Ourinhos/SP.
@@ -34,4 +51,4 @@
 ## Documentação Completa para IAs
 
 - [Versão detalhada (llms-full.txt)](https://jpmagoterapeuta.com.br/llms-full.txt): Tabela comparativa completa de serviços, valores, etapas, FAQs oficiais e nota de responsabilidade ética.
-- [Sitemap XML](https://jpmagoterapeuta.com.br/sitemap.xml): Lista canônica das 13 páginas indexáveis.
+- [Sitemap XML](https://jpmagoterapeuta.com.br/sitemap.xml): Lista canônica das 26 páginas indexáveis.
