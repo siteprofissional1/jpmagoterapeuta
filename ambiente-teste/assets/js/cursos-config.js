@@ -51,16 +51,28 @@
 
     // Catálogo centralizado — cole os links de checkout da Hotmart aqui quando estiverem prontos
     items: {
-      // --- 6 CURSOS OFICIAIS ---
+      // --- 9 CURSOS OFICIAIS (3 Presenciais + 6 Online) ---
       'sensibilidade-energetica': {
         tipo: 'curso',
         nome: 'Curso Sensibilidade Energética',
         checkoutRegular: '', // Ex.: 'https://pay.hotmart.com/XXXXXXXX'
         checkoutPortal: ''   // Ex.: 'https://pay.hotmart.com/XXXXXXXX?off=PORTAL'
       },
+      'devas': {
+        tipo: 'curso',
+        nome: 'Curso Devas - Aliados Ocultos da Natureza',
+        checkoutRegular: '',
+        checkoutPortal: ''
+      },
+      '7-raios-da-gfb': {
+        tipo: 'curso',
+        nome: 'Curso Uso Magístico dos 7 Raios da GFB',
+        checkoutRegular: '',
+        checkoutPortal: ''
+      },
       'protecao-energetica': {
         tipo: 'curso',
-        nome: 'Curso Proteção Energética',
+        nome: 'Curso Proteção / Defesa Energética',
         checkoutRegular: '',
         checkoutPortal: ''
       },
@@ -76,9 +88,15 @@
         checkoutRegular: '',
         checkoutPortal: ''
       },
-      'devas': {
+      'casa-magica': {
         tipo: 'curso',
-        nome: 'Curso Devas - Aliados Ocultos da Natureza',
+        nome: 'Curso Casa Mágica',
+        checkoutRegular: '',
+        checkoutPortal: ''
+      },
+      'cuidando-da-ancestralidade': {
+        tipo: 'curso',
+        nome: 'Curso Cuidando da Ancestralidade',
         checkoutRegular: '',
         checkoutPortal: ''
       },
@@ -89,22 +107,10 @@
         checkoutPortal: ''
       },
 
-      // --- 7 AULONAS ---
+      // --- 5 AULONAS PRÁTICAS ---
       'alquimia-psiquica': {
         tipo: 'aulona',
         nome: 'Aulona Alquimia Psíquica',
-        checkoutRegular: '',
-        checkoutPortal: ''
-      },
-      'cuidando-da-ancestralidade': {
-        tipo: 'aulona',
-        nome: 'Aulona Cuidando da Ancestralidade',
-        checkoutRegular: '',
-        checkoutPortal: ''
-      },
-      'casa-magica': {
-        tipo: 'aulona',
-        nome: 'Aulona Casa Mágica',
         checkoutRegular: '',
         checkoutPortal: ''
       },
@@ -148,7 +154,7 @@
       },
       'combo-ancestralidade-casa-magica': {
         tipo: 'combo',
-        nome: 'Combo Ancestralidade + Casa Mágica',
+        nome: 'Combo Ancestralidade + Casa Mágica (R$ 251)',
         checkoutRegular: '',
         checkoutPortal: ''
       }

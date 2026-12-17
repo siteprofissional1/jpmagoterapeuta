@@ -502,6 +502,19 @@ a.trail-item-name:hover {
   gap: 0.85rem;
 }
 
+.catalog-grid--2col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.combo-price {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0.65rem 0 0.25rem;
+  line-height: 1.1;
+}
+
 .card-actions-stack {
   display: flex;
   flex-direction: column;
@@ -826,6 +839,7 @@ body.portal-active .aulona-price-regular {
 
 @media (max-width: 640px) {
   .catalog-grid,
+  .catalog-grid--2col,
   .combos-grid {
     grid-template-columns: 1fr;
   }
