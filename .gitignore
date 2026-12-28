@@ -2,7 +2,8 @@
 # GITIGNORE - JP MAGO TERAPEUTA (jpmagoterapeuta.com.br)
 # ==============================================================================
 
-# Pastas de ambiente de teste local (ambiente-teste/ liberado temporariamente para validação do João)
+# Pastas de ambiente de teste local (não publicadas em produção)
+ambiente-teste/
 *-ambiente-teste/
 
 # Diretorios internos de agentes, backups e documentacao local

@@ -281,6 +281,21 @@
   gap: 0.75rem;
 }
 
+/* 5º card da seção Atendimentos (Cursos & Aulonas) ocupando toda a largura sem espaço vazio */
+.service-card--wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.service-card--wide .service-meta {
+  border-top: none;
+  padding-top: 0;
+  margin-bottom: 1.25rem;
+}
+
 /* TÉCNICAS E CONHECIMENTOS (6 PÁGINAS DE SEO LOCAL) */
 .techniques-grid {
   display: grid;
@@ -507,6 +522,7 @@
   .home-hero-grid,
   .about-grid,
   .services-grid,
+  .service-card--wide,
   .modalities-grid {
     grid-template-columns: 1fr;
   }

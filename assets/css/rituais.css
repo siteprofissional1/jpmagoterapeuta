@@ -104,6 +104,39 @@
   color: rgba(255, 255, 255, 0.92);
 }
 
+/* Destaque de urgência elegante para Vagas Limitadas */
+.rituais-badge--limited {
+  background: var(--yellow);
+  color: var(--navy);
+  border-color: var(--yellow);
+}
+
+.ritual-limited-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--yellow-light);
+  border: 1px solid rgba(245, 197, 24, 0.45);
+  background: rgba(245, 197, 24, 0.12);
+  padding: 0.32rem 0.75rem;
+  border-radius: var(--radius-sm);
+  margin-left: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.ritual-feature-card--emotional {
+  margin-top: 2.25rem;
+  margin-bottom: 0;
+}
+
+.ritual-feature-card--emotional::before {
+  background: linear-gradient(to right, #93C5FD, var(--yellow), #F9A8D4);
+}
+
 /* ==========================================================================
    ESTRUTURA COMUM DE TODOS OS RITUAIS (3 PASSOS)
    ========================================================================== */

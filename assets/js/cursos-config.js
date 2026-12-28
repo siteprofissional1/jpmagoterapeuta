@@ -21,7 +21,7 @@
  *
  * 3. COMO TESTAR A PROMOÇÃO EM QUALQUER DIA DO ANO:
  *    - Adicione `?portal=1` no final da URL (ou `?portal=12/12`, `?portal=07/07`).
- *    - Ex.: https://jpmagoterapeuta.com.br/ambiente-teste/cursos/?portal=1
+ *    - Ex.: https://jpmagoterapeuta.com.br/cursos/?portal=1
  * ============================================================================
  */
 

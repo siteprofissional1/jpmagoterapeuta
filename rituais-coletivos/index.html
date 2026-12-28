@@ -53,7 +53,7 @@
       "name": "Rituais Coletivos Ao Vivo | Calendário — João Palma",
       "description": "Rituais Coletivos ao vivo com João Palma: 3 Luas (R$ 197 + curso), 7 Deuses da Sorte em 29/07 beneficente (R$ 153) e Dezembro (R$ 89 + Mapa).",
       "inLanguage": "pt-BR",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-16",
       "isPartOf": {
         "@id": "https://jpmagoterapeuta.com.br/#website"
       }
@@ -96,6 +96,13 @@
             "priceCurrency": "BRL",
             "price": "89.00",
             "description": "Ritual coletivo de dezembro para harmonização com a energia do próximo ano + bônus Mapa Tarológico Pessoal (de R$ 125 por R$ 89)."
+          },
+          {
+            "@type": "Offer",
+            "name": "Ritual das Mães — Harmonização Emocional (Julho e Dezembro)",
+            "priceCurrency": "BRL",
+            "price": "242.00",
+            "description": "Ritual coletivo ao vivo com vagas limitadas, vendido em conjunto (os dois rituais: julho e dezembro) por R$ 242,00, na força de Maria (Grande Mãe do Ocidente) e Kuan Yin (Grande Mãe do Oriente), com bônus Alquimia Psíquica Prática."
           }
         ]
       }
@@ -142,6 +149,14 @@
             "@type": "Answer",
             "text": "Basta clicar em qualquer botão de WhatsApp nesta página para falar diretamente com João Palma pelo número (14) 99790-8367 e garantir sua vaga no próximo ritual coletivo."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o Ritual de Harmonização Emocional de Julho e Dezembro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Realizado em julho e dezembro na força de Maria (Grande Mãe do Ocidente) e de Kuan Yin (Grande Mãe do Oriente), conta com vagas limitadas e oferece como bônus a Alquimia Psíquica Prática."
+          }
         }
       ]
     },
@@ -183,6 +198,7 @@
           <li><a href="../fortune/">Fortune</a></li>
           <li><a href="../arcano/">Arcano</a></li>
           <li><a href="../rituais-coletivos/" aria-current="page">Rituais</a></li>
+          <li><a href="../cursos/">Cursos</a></li>
           <li><a href="../podcasts/">Podcasts</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
@@ -213,6 +229,7 @@
       <li><a href="../fortune/">Tratamento Fortune <span>→</span></a></li>
       <li><a href="../arcano/">Aconselhamento Arcano <span>→</span></a></li>
       <li><a href="../rituais-coletivos/" aria-current="page">Rituais Coletivos <span>→</span></a></li>
+      <li><a href="../cursos/">Cursos &amp; Aulonas <span>→</span></a></li>
       <li><a href="../podcasts/">Podcasts e Entrevistas <span>→</span></a></li>
       <li><a href="#contato">Contato e Localização <span>→</span></a></li>
     </ul>
@@ -241,10 +258,11 @@
           </p>
 
           <div class="rituais-badges">
+            <span class="rituais-badge rituais-badge--limited">✦ Vagas Limitadas</span>
             <span class="rituais-badge">Preparação 7 Dias Antes</span>
             <span class="rituais-badge">Preparo Especial no Dia</span>
             <span class="rituais-badge">Ritual Ao Vivo em Grupo</span>
-            <span class="rituais-badge">3 Ciclos no Ano</span>
+            <span class="rituais-badge">4 Rituais no Ano</span>
           </div>
 
           <div class="cta-actions" style="margin: 0;">
@@ -320,6 +338,7 @@
           <div class="ritual-feature-header">
             <div>
               <span class="ritual-period-pill">✦ Início do Ano · Ciclo Completo</span>
+              <span class="ritual-limited-tag">Vagas Limitadas</span>
               <h3>Fortalecimento da Conexão com o Eu Superior através das 3 Luas</h3>
               <p class="ritual-feature-desc">
                 Uma jornada coletiva em três encontros de Lua Cheia no início do ano, dedicados às três chamas sagradas para alinhar força, sabedoria e amor em profunda conexão com o seu Eu Superior.
@@ -380,6 +399,7 @@
           <article class="ritual-card ritual-card--charity reveal" id="sete-deuses">
             <div>
               <span class="ritual-period-pill ritual-period-pill--charity">✦ 29 de Julho · Ação Beneficente</span>
+              <span class="ritual-limited-tag">Vagas Limitadas</span>
               <h3>Ritual da Bênção com os 7 Deuses da Sorte</h3>
               <p>
                 Um encontro especial realizado no dia <strong>29 de julho</strong> para invocar bênçãos, abertura de caminhos e boa fortuna — unindo espiritualidade prática e solidariedade.
@@ -415,6 +435,7 @@
           <article class="ritual-card reveal" id="dezembro">
             <div>
               <span class="ritual-period-pill">✦ Dezembro · Virada de Ciclo</span>
+              <span class="ritual-limited-tag">Vagas Limitadas</span>
               <h3>Ritual de Harmonização com a Energia do Próximo Ano</h3>
               <p>
                 Realizado em <strong>dezembro</strong> para encerrar o ano com equilíbrio e harmonizar seu campo pessoal com as forças e oportunidades do novo ciclo que se inicia.
@@ -447,6 +468,74 @@
             </div>
           </article>
         </div>
+
+        <!-- RITUAL 4: RITUAL DAS MÃES — JULHO E DEZEMBRO (HARMONIZAÇÃO EMOCIONAL — MARIA E KUAN YIN) -->
+        <article class="ritual-feature-card ritual-feature-card--emotional reveal" id="harmonizacao-emocional">
+          <div class="ritual-feature-header">
+            <div>
+              <span class="ritual-period-pill">✦ Julho e Dezembro · Conjunto Completo</span>
+              <span class="ritual-limited-tag">Vagas Limitadas</span>
+              <h3>Ritual das Mães — Harmonização Emocional</h3>
+              <p class="ritual-feature-desc">
+                Conduzido em <strong>julho</strong> e em <strong>dezembro</strong> na força amorosa e acolhedora de <strong>Maria, Grande Mãe do Ocidente</strong>, e de <strong>Kuan Yin, Grande Mãe do Oriente</strong>, voltado à pacificação, acolhimento e reorganização do campo emocional.
+              </p>
+              <ul class="ritual-points">
+                <li><strong>Os dois rituais vendidos em conjunto</strong> (Julho e Dezembro — não vendidos separadamente)</li>
+                <li>Na força de <strong>Maria (Grande Mãe do Ocidente)</strong> e <strong>Kuan Yin (Grande Mãe do Oriente)</strong></li>
+                <li>Inclui preparação 7 dias antes, preparo especial no dia e participação ao vivo</li>
+                <li>Quem participa ganha o bônus exclusivo: <strong>Alquimia Psíquica Prática</strong></li>
+              </ul>
+            </div>
+
+            <div class="ritual-offer-box">
+              <span class="ritual-price-label">Os 2 Rituais Juntos (Julho &amp; Dezembro)</span>
+              <div class="ritual-price-row">
+                <span class="ritual-price-current">R$ 242</span>
+              </div>
+              <div class="ritual-bonus-pill">
+                <strong>Bônus exclusivo incluso:</strong> você ganha <em>Alquimia Psíquica Prática</em> ao participar do Ritual das Mães.
+              </div>
+              <p class="ritual-combo-alert">
+                <span>✦</span>
+                <span>Importante: os dois rituais são vendidos em conjunto (não separados) · Vagas limitadas.</span>
+              </p>
+              <a
+                href="https://wa.me/5514997908367?text=Oi%2C%20vim%20pelo%20site%20na%20p%C3%A1gina%20Rituais%20Coletivos%20%28Ritual%20das%20M%C3%A3es%20-%20Harmoniza%C3%A7%C3%A3o%20Emocional%29%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-navy btn-lg"
+                data-track="whatsapp_click"
+                data-track-location="rituais_harmonizacao_emocional" data-wa-message="Oi, vim pelo site na página Rituais Coletivos (Ritual das Mães - Harmonização Emocional) e gostaria de mais informações."
+                data-service="rituais"
+              >Garantir Vaga — Ritual das Mães →</a>
+            </div>
+          </div>
+        </article>
+        <!-- BENEFÍCIOS PARA CLIENTES HARMONY/FORTUNE E ORDENS FRATERNAS -->
+        <div class="perks-grid reveal">
+          <div class="perk-card">
+            <span class="perk-kicker">✦ Benefícios de Clientes Harmony &amp; Fortune</span>
+            <h3>Rituais bônus do ciclo + cupom recorrente de 15%</h3>
+            <ul class="perk-list">
+              <li><strong>Tratamento Harmony:</strong> quem faz o Harmony no ano ganha participação no <strong>Ritual das Mães — Harmonização Emocional</strong> (2x/ano, ciclo vigente) + <strong>cupom de 15% de desconto</strong> nos Rituais Coletivos.</li>
+              <li><strong>Tratamento Fortune:</strong> quem faz o Fortune no ano ganha participação no <strong>Ritual da Bênção com os 7 Deuses da Sorte</strong> (ciclo vigente) + <strong>cupom recorrente de 15% de desconto</strong> nos Rituais Coletivos.</li>
+              <li>Os benefícios recorrentes de 15% para ex-clientes são válidos <strong>enquanto o programa de rituais coletivos estiver ativo</strong> e não acumulam para períodos futuros.</li>
+            </ul>
+          </div>
+
+          <div class="perk-card">
+            <span class="perk-kicker">✦ Condição para Ordens Fraternas</span>
+            <h3>20% de desconto — AMORC, DeMolay e Martinismo</h3>
+            <ul class="perk-list">
+              <li>Integrantes da <strong>AMORC</strong>, <strong>Ordem DeMolay</strong> e <strong>Martinismo</strong> têm <strong>20% de desconto em tudo</strong> — incluindo Rituais Coletivos, tratamentos e cursos.</li>
+              <li>Para aplicar o desconto, basta informar sua filiação pelo WhatsApp antes da confirmação do pagamento.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="non-cumulative-bar reveal">
+          <strong>Regra de não-cumulação:</strong> Os cupons e descontos (clientes Harmony/Fortune, AMORC, DeMolay e Martinismo ou condições promocionais) <strong>não são cumulativos</strong>, são pessoais e intransferíveis e devem ser informados antes da emissão do pagamento (não se aplicam retroativamente). Nos rituais coletivos bônus, o acesso ocorre nas datas agendadas do ciclo vigente (sem reposição individual).
+        </div>
       </div>
     </section>
 
@@ -478,13 +567,14 @@
                 <strong>João Palma</strong> conduz os Rituais Coletivos unindo tradição magística, seriedade espiritual e linguagem clara, criando um espaço seguro para que cada participante vivencie o ritual com presença e propósito.
               </p>
               <p>
-                Além dos Rituais Coletivos, João Palma também conduz o <strong>Tratamento Harmony</strong>, o <strong>Tratamento Fortune</strong> e o <strong>Aconselhamento Arcano</strong>, atendendo online e presencialmente em Ourinhos/SP.
+                Além dos Rituais Coletivos, João Palma também conduz o <strong>Tratamento Harmony</strong>, o <strong>Tratamento Fortune</strong>, o <strong>Aconselhamento Arcano</strong> e os <strong>Cursos &amp; Aulonas</strong>, atendendo online e presencialmente em Ourinhos/SP.
               </p>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.5rem;">
               <a href="../harmony/" class="btn btn-blue btn-sm">Tratamento Harmony</a>
               <a href="../fortune/" class="btn btn-blue btn-sm">Tratamento Fortune</a>
               <a href="../arcano/" class="btn btn-outline-dark btn-sm">Aconselhamento Arcano</a>
+              <a href="../cursos/" class="btn btn-outline-dark btn-sm">Cursos &amp; Aulonas</a>
             </div>
           </div>
         </div>
@@ -547,11 +637,21 @@
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Como funciona o Ritual das Mães (Harmonização Emocional) de Julho e Dezembro?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer">O <strong>Ritual das Mães (Harmonização Emocional)</strong> é realizado em <strong>julho e dezembro</strong> na força de <strong>Maria (Grande Mãe do Ocidente)</strong> e de <strong>Kuan Yin (Grande Mãe do Oriente)</strong>. Os dois rituais são <strong>vendidos em conjunto por R$ 242</strong>, possuem vagas limitadas e oferecem como bônus a <strong>Alquimia Psíquica Prática</strong>.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
               <span>Como garantir minha vaga no próximo ritual?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              <div class="faq-answer">Clique em qualquer botão de WhatsApp desta página para falar diretamente com João Palma pelo <strong>(14) 99790-8367</strong>, conferir as próximas datas abertas e confirmar sua participação.</div>
+              <div class="faq-answer">Como os rituais coletivos possuem <strong>vagas limitadas</strong>, clique em qualquer botão de WhatsApp desta página para falar diretamente com João Palma pelo <strong>(14) 99790-8367</strong>, conferir as próximas datas abertas e garantir sua participação.</div>
             </div>
           </div>
         </div>
@@ -611,6 +711,7 @@
           <li><a href="../fortune/">Tratamento Fortune</a></li>
           <li><a href="../arcano/">Aconselhamento Arcano</a></li>
           <li><a href="../rituais-coletivos/">Rituais Coletivos</a></li>
+          <li><a href="../cursos/">Cursos &amp; Aulonas</a></li>
           <li><a href="../podcasts/">Podcasts e Entrevistas</a></li>
           <li><a href="../bio/">Links (Bio)</a></li>
         </ul>

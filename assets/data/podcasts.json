@@ -351,6 +351,19 @@
   },
   {
     "index": 26,
+    "id": "r7VSjAC5AL8",
+    "url": "https://www.youtube.com/live/r7VSjAC5AL8",
+    "watchUrl": "https://www.youtube.com/watch?v=r7VSjAC5AL8",
+    "thumbnail": "https://i.ytimg.com/vi/r7VSjAC5AL8/hqdefault.jpg",
+    "title": "EPISÓDIO 37 - OS EXTRAORDINÁRIOS DE PORTAS ABERTAS -  CONVIDADOS SURPRESA!!!",
+    "channel": "Os Extraordinários Podcast",
+    "channelUrl": "https://www.youtube.com/@Os.Extraordinarios.podcast",
+    "status": "ok",
+    "publishedDate": "2026-10-07",
+    "publishedDateBr": "07/10/2026"
+  },
+  {
+    "index": 27,
     "id": "bVyEIU0_V3A",
     "url": "https://youtu.be/bVyEIU0_V3A",
     "watchUrl": "https://www.youtube.com/watch?v=bVyEIU0_V3A",
@@ -364,7 +377,7 @@
     "publishedDateBr": "08/10/2026"
   },
   {
-    "index": 27,
+    "index": 28,
     "id": "nw_u5s1QwaQ",
     "url": "https://youtu.be/nw_u5s1QwaQ",
     "watchUrl": "https://www.youtube.com/watch?v=nw_u5s1QwaQ",
@@ -378,7 +391,7 @@
     "publishedDateBr": "31/10/2026"
   },
   {
-    "index": 28,
+    "index": 29,
     "id": "xzNLZZZlL_s",
     "url": "https://youtu.be/xzNLZZZlL_s",
     "watchUrl": "https://www.youtube.com/watch?v=xzNLZZZlL_s",
@@ -390,5 +403,44 @@
     "publishedAt": "ERROR:HTTP Error 429: Too Many Requests",
     "publishedDate": "2026-11-26",
     "publishedDateBr": "26/11/2026"
+  },
+  {
+    "index": 30,
+    "id": "gt9EZZOeh6A",
+    "url": "https://youtu.be/gt9EZZOeh6A",
+    "watchUrl": "https://www.youtube.com/watch?v=gt9EZZOeh6A",
+    "thumbnail": "https://i.ytimg.com/vi/gt9EZZOeh6A/hqdefault.jpg",
+    "title": "Revista da Cidade | João Palma (Mago e Terapeuta) | Edição de 07 de Dezembro de 2026",
+    "channel": "TVC Ourinhos",
+    "channelUrl": "https://www.youtube.com/@tvcourinhos",
+    "status": "ok",
+    "publishedDate": "2026-12-07",
+    "publishedDateBr": "07/12/2026"
+  },
+  {
+    "index": 31,
+    "id": "SdpwS_uF3GQ",
+    "url": "https://www.youtube.com/live/SdpwS_uF3GQ",
+    "watchUrl": "https://www.youtube.com/watch?v=SdpwS_uF3GQ",
+    "thumbnail": "https://i.ytimg.com/vi/SdpwS_uF3GQ/hqdefault.jpg",
+    "title": "EPISÓDIO 46 -  🚪✨ DE PORTAS ABERTAS — CONVIDADOS SURPRESA 🚪✨",
+    "channel": "Os Extraordinários Podcast",
+    "channelUrl": "https://www.youtube.com/@Os.Extraordinarios.podcast",
+    "status": "ok",
+    "publishedDate": "2026-12-09",
+    "publishedDateBr": "09/12/2026"
+  },
+  {
+    "index": 32,
+    "id": "jRVLnnYXrfI",
+    "url": "https://www.youtube.com/live/jRVLnnYXrfI",
+    "watchUrl": "https://www.youtube.com/watch?v=jRVLnnYXrfI",
+    "thumbnail": "https://i.ytimg.com/vi/jRVLnnYXrfI/hqdefault.jpg",
+    "title": "AS CARTAS PARA 2027: O QUE O TAROT REVELA SOBRE O NOVO ANO? | João Palma #ep314",
+    "channel": "Fraternidade - Equipe 23",
+    "channelUrl": "https://www.youtube.com/@canalfraternidade",
+    "status": "ok",
+    "publishedDate": "2026-12-15",
+    "publishedDateBr": "15/12/2026"
   }
 ]
