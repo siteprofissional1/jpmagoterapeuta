@@ -45,7 +45,8 @@
     'eft-em-ourinhos-emotional-freedom-techniques': 'EFT em Ourinhos',
     'mesa-radionica-em-ourinhos': 'Mesa Radiônica em Ourinhos',
     'reiki-em-ourinhos': 'Reiki em Ourinhos',
-    'terapia-holistica-em-ourinhos': 'Terapia Holística em Ourinhos'
+    'terapia-holistica-em-ourinhos': 'Terapia Holística em Ourinhos',
+    '404': 'Não Encontrada (404)'
   });
 
   function buildWhatsAppUrl(message) {
