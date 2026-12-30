@@ -262,15 +262,19 @@
 }
 
 .service-meta li {
+  display: block;
+  position: relative;
+  padding-left: 1.2rem;
   font-size: 0.9rem;
+  line-height: 1.55;
   color: rgba(255, 255, 255, 0.88);
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
 }
 
 .service-meta li::before {
   content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0.04rem;
   color: var(--yellow);
   font-size: 0.78rem;
 }

@@ -480,18 +480,21 @@ a.trail-item-name:hover {
 }
 
 .course-highlights li {
+  display: block;
+  position: relative;
+  padding-left: 1.15rem;
   font-size: 0.85rem;
+  line-height: 1.55;
   color: rgba(255, 255, 255, 0.88);
-  display: flex;
-  align-items: flex-start;
-  gap: 0.45rem;
 }
 
 .course-highlights li::before {
   content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
   color: var(--yellow);
   font-size: 0.75rem;
-  margin-top: 0.1rem;
 }
 
 .course-footer {
@@ -724,15 +727,19 @@ body.portal-active .aulona-price-regular {
 }
 
 .combo-items li {
+  display: block;
+  position: relative;
+  padding-left: 1.15rem;
   font-size: 0.92rem;
   font-weight: 700;
-  display: flex;
-  align-items: flex-start;
-  gap: 0.45rem;
+  line-height: 1.5;
 }
 
 .combo-items li::before {
   content: '+';
+  position: absolute;
+  left: 0;
+  top: 0;
   font-weight: 900;
 }
 

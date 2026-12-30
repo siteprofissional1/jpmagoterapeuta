@@ -154,15 +154,19 @@
 }
 
 .gps-points li {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
   font-size: 0.92rem;
+  line-height: 1.6;
   color: var(--white);
 }
 
 .gps-points li::before {
   content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--yellow);
 }
 
@@ -224,15 +228,19 @@
 }
 
 .stage-list li {
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
   font-size: 0.92rem;
+  line-height: 1.6;
   color: rgba(255, 255, 255, 0.9);
-  display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
 }
 
 .stage-list li::before {
   content: '→';
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--yellow);
   font-weight: 700;
 }
@@ -304,16 +312,207 @@
 }
 
 .arcano-pay-list li {
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
   font-size: 0.94rem;
   font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
+  line-height: 1.55;
 }
 
 .arcano-pay-list li::before {
   content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
   font-weight: 900;
+}
+
+/* Grade de 3 níveis do Atendimento Arcano (Análise R$ 89, Aconselhamento R$ 135, Previsão Anual R$ 1.458) */
+.arcano-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+  margin-bottom: 2.25rem;
+}
+
+.arcano-tier-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.65rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.35rem;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.arcano-tier-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.arcano-tier-card--featured {
+  background: linear-gradient(180deg, #fffdf4 0%, var(--white) 100%);
+  border-color: rgba(212, 168, 0, 0.55);
+  border-top: 5px solid var(--yellow-dark);
+  box-shadow: var(--shadow-md);
+}
+
+.arcano-tier-card--annual {
+  background: var(--navy);
+  color: var(--white);
+  border-color: rgba(245, 197, 24, 0.38);
+  border-top: 5px solid var(--yellow);
+}
+
+.arcano-tier-kicker {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--sky);
+  color: var(--blue);
+  margin-bottom: 0.75rem;
+}
+
+.arcano-tier-card--featured .arcano-tier-kicker {
+  background: var(--yellow);
+  color: var(--navy);
+}
+
+.arcano-tier-card--annual .arcano-tier-kicker {
+  background: rgba(245, 197, 24, 0.18);
+  color: var(--yellow);
+  border: 1px solid rgba(245, 197, 24, 0.4);
+}
+
+.arcano-tier-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 0.45rem;
+}
+
+.arcano-tier-card--annual h3 {
+  color: var(--white);
+}
+
+.arcano-tier-tagline {
+  font-size: 0.91rem;
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.arcano-tier-card--annual .arcano-tier-tagline {
+  color: var(--yellow-light);
+}
+
+.arcano-tier-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.arcano-tier-price-old {
+  font-size: 0.92rem;
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+.arcano-tier-price {
+  font-family: var(--font-display);
+  font-size: 1.95rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.1;
+}
+
+.arcano-tier-card--annual .arcano-tier-price {
+  color: var(--yellow);
+}
+
+.arcano-tier-price-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 1.1rem;
+  line-height: 1.45;
+}
+
+.arcano-tier-card--annual .arcano-tier-price-sub {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.arcano-tier-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--text-mid);
+}
+
+.arcano-tier-card--annual .arcano-tier-list {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.arcano-tier-list li {
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.arcano-tier-list li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0.02rem;
+  color: var(--yellow-dark);
+  font-weight: 700;
+}
+
+.arcano-tier-card--annual .arcano-tier-list li::before {
+  color: var(--yellow);
+}
+
+.arcano-tier-ideal {
+  margin-top: 1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--sky);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-mid);
+}
+
+.arcano-tier-card--annual .arcano-tier-ideal {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(245, 197, 24, 0.22);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.arcano-tier-card .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .arcano-tiers-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .steps-card {

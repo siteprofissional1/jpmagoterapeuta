@@ -258,15 +258,19 @@
 }
 
 .investment-list li {
+  display: block;
+  position: relative;
+  padding-left: 1.2rem;
   font-size: 0.86rem;
   font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
+  line-height: 1.5;
 }
 
 .investment-list li::before {
   content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
   font-weight: 900;
 }
 

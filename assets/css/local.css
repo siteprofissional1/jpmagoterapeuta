@@ -122,18 +122,21 @@
 }
 
 .check-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
+  display: block;
+  position: relative;
+  padding-left: 1.35rem;
   font-size: 0.98rem;
+  line-height: 1.65;
   color: var(--text-mid);
 }
 
 .check-list li::before {
   content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0.02rem;
   color: var(--yellow-dark);
   font-weight: 900;
-  flex-shrink: 0;
 }
 
 .check-list--arrow li::before {

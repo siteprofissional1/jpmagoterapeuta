@@ -1236,17 +1236,18 @@ input:focus-visible {
 }
 
 .perk-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
 }
 
 .perk-list li::before {
   content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0.02rem;
   color: var(--yellow);
   font-weight: 700;
-  flex-shrink: 0;
-  margin-top: 0.05rem;
 }
 
 .perk-card--light .perk-list li::before {
@@ -1340,16 +1341,18 @@ input:focus-visible {
 }
 
 .compare-points li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
 }
 
 .compare-points li::before {
   content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--blue);
   font-weight: 800;
-  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -1412,5 +1415,12 @@ input:focus-visible {
   }
   .cta-actions .btn {
     width: 100%;
+  }
+  .perk-card,
+  .compare-card {
+    padding: 1.4rem 1.2rem;
+  }
+  .non-cumulative-bar {
+    padding: 0.95rem 1.1rem;
   }
 }

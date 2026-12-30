@@ -111,30 +111,157 @@
   border-color: var(--yellow);
 }
 
+.ritual-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.ritual-pills-row .ritual-period-pill,
+.ritual-pills-row .ritual-limited-tag {
+  margin: 0;
+}
+
 .ritual-limited-tag {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--yellow-light);
   border: 1px solid rgba(245, 197, 24, 0.45);
   background: rgba(245, 197, 24, 0.12);
-  padding: 0.32rem 0.75rem;
+  padding: 0.36rem 0.75rem;
   border-radius: var(--radius-sm);
-  margin-left: 0.5rem;
   margin-bottom: 1.1rem;
 }
 
 .ritual-feature-card--emotional {
   margin-top: 2.25rem;
-  margin-bottom: 0;
+  margin-bottom: 2.25rem;
 }
 
 .ritual-feature-card--emotional::before {
   background: linear-gradient(to right, #93C5FD, var(--yellow), #F9A8D4);
+}
+
+.ritual-feature-card--archangels {
+  margin-top: 2.25rem;
+  margin-bottom: 2.25rem;
+}
+
+.ritual-feature-card--archangels::before {
+  background: linear-gradient(to right, #60A5FA, #34D399, var(--yellow), #F97316);
+}
+
+/* Grid dos 4 Arcanjos (Gabriel, Rafael, Miguel, Uriel) */
+.archangels-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.archangel-card {
+  background: rgba(8, 18, 41, 0.78);
+  border: 1px solid rgba(245, 197, 24, 0.22);
+  border-top: 3px solid var(--yellow);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.05rem;
+}
+
+.archangel-role {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--yellow-light);
+  margin-bottom: 0.4rem;
+}
+
+.archangel-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+
+.archangel-card p {
+  font-size: 0.84rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.55;
+}
+
+/* Combos de Rituais Coletivos (-5%) */
+.ritual-combos-box {
+  margin-top: 2.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ritual-combos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.ritual-combo-card {
+  background: var(--yellow);
+  color: var(--navy);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+}
+
+.ritual-combo-kicker {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background: rgba(13, 27, 62, 0.14);
+  color: var(--navy);
+  margin-bottom: 0.7rem;
+}
+
+.ritual-combo-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 0.55rem;
+}
+
+.ritual-combo-card p {
+  font-size: 0.93rem;
+  color: var(--navy);
+  opacity: 0.9;
+  line-height: 1.65;
+}
+
+.ritual-combo-badge {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--yellow);
+  background: var(--navy);
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-sm);
+  margin-top: 0.85rem;
 }
 
 /* ==========================================================================
@@ -396,7 +523,7 @@
   line-height: 1.5;
 }
 
-/* Grid de 2 colunas para Julho (7 Deuses da Sorte) e Dezembro (Próximo Ano) */
+/* Grid secundário de 2 colunas para rituais */
 .rituals-secondary-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -453,18 +580,21 @@
 }
 
 .ritual-points li {
-  font-size: 0.91rem;
+  display: block;
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.92rem;
+  line-height: 1.62;
   color: rgba(255, 255, 255, 0.9);
-  display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
 }
 
 .ritual-points li::before {
   content: '✦';
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
   color: var(--yellow);
   font-size: 0.8rem;
-  margin-top: 0.1rem;
 }
 
 /* Nota de responsabilidade e seção sobre */
@@ -491,8 +621,12 @@
   .rituals-secondary-grid,
   .ritual-flow-grid,
   .moons-grid,
+  .ritual-combos-grid,
   .bio-grid {
     grid-template-columns: 1fr;
+  }
+  .archangels-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -501,7 +635,14 @@
     padding: 6.2rem 0 3.5rem;
   }
   .ritual-feature-card,
-  .ritual-card {
-    padding: 1.75rem 1.35rem;
+  .ritual-card,
+  .ritual-combo-card {
+    padding: 1.55rem 1.2rem;
+  }
+  .ritual-offer-box {
+    padding: 1.4rem 1.2rem;
+  }
+  .archangels-grid {
+    grid-template-columns: 1fr;
   }
 }
